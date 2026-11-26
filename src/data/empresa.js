@@ -55,6 +55,13 @@ export const empresa = {
       foto: "/images/alecsander.png",
       alt: "Foto de Alecsander Alves",
       descricao: "Chegou com o propósito de fortalecer a presença digital da empresa e impulsionar seu crescimento."
+    },
+    {
+      nome: "Bento Hinoto",
+      cargo: "Desenvolvedor Full Stack",
+      foto: "/images/bento.png",
+      alt: "Foto de Bento Hinoto",
+      descricao: "Especialista em desenvolvimento Full Stack, trouxe inovação e criatividade para os projetos da empresa."
     }
   ]
 };
