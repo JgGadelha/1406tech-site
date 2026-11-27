@@ -14,3 +14,4 @@ conectando negócios ao futuro com agilidade, segurança e sem burocracia.
 - **Gabriel Gadelha** — CEO e Desenvolvedor FrontEnd
 - **Brenno Victor** — CTO e Desenvolvedor BackEnd
 - **Alecsander Alves** — Diretor de criação
+- **Bento Hinoto** — Desenvolvedor Full Stack

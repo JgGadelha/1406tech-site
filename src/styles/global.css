@@ -1,4 +1,5 @@
 /* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');
 :root {
   /* Paleta de Cores baseada no Logo */
   --cor-primaria: #F2F2F2; 
@@ -41,8 +42,7 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-family: 'Zen Dots', cursive;
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
   line-height: 1.6;
