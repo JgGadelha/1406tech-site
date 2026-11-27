@@ -30,8 +30,8 @@
 
   /* Variáveis Estruturais */
   --borda-raio: 8px;
-  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --sombra-cartao: 0 4px 6px -1px rgb(0, 0, 0);
+  --sombra-cartao-hover: 0 10px 15px -3px rgba(237, 233, 233, 0.499);
   --espacamento-secao: 4rem;
 }
 
