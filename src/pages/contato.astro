@@ -4,10 +4,12 @@ import Cartao from '../components/Cartao.astro';
 import { empresa } from '../data/empresa.js';
 ---
 
+
 <LayoutBase 
 	titulo="Fale Conosco" 
 	descricao={`Entre em contato com a ${empresa.nome}.`}
 >
+	<img src="/images/empresa.jpg" alt="Prédio da empresa" width="61%" style="margin-left: 19%; margin-top: 2%; border-radius: 2%;" />
 	<section class="secao">
 		<div class="container">
 			<div class="cabecalho-secao">
