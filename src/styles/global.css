@@ -104,5 +104,5 @@ a:hover {
 .btn:hover {
   background-color: var(--cor-primaria);
   text-decoration: none;
-  color: var(--cor-fundo);
+  color: var(--cor-secundaria);
 }

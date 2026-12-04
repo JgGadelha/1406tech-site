@@ -11,7 +11,7 @@ import { empresa } from '../data/empresa.js';
 >
 	<section class="secao">
 		<div class="container">
-			<img src="/images/empresa.jpg" alt="Prédio da empresa" width="100%" style="border-radius: 2%; margin-bottom: 2% 0;" />
+			<img src="/images/empresa.jpg" alt="Prédio da empresa" width="100%" style="border-radius: 2%;border:5px; border-color: #800000;" />
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
 				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
@@ -21,7 +21,7 @@ import { empresa } from '../data/empresa.js';
 				<Cartao>
 					<h2>Nossa Sede</h2>
 					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
+						{empresa.contato.endereco.logradouro} {empresa.contato.endereco.complemento}<br/>
 						{empresa.contato.endereco.bairro}<br/>
 						{empresa.contato.endereco.cidadeEstado}<br/>
 						CEP: {empresa.contato.endereco.cep}
@@ -57,7 +57,7 @@ import { empresa } from '../data/empresa.js';
 	.grid-contato h2 {
 		font-size: 1.25rem;
 		margin-bottom: 1rem;
-		color: var(--cor-secundaria);
+		color: var(--cor-primaria);
 	}
 
 	address {
